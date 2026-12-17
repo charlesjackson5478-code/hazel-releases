@@ -4,13 +4,23 @@
 
 ## Download the latest version
 
-**Hazel 6.9** — [Hazel-6.9.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v6.9/Hazel-6.9.apk)
+**Hazel 7.0**: [Hazel-7.0.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.0/Hazel-7.0.apk)
 
-Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready.
+Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
 
-## What's new in 6.9
+## What's new in 7.0
 
-- 🌍 **Earth requests reach closed phones** — sealed so only they can open it, and it wakes their phone
+- 💋 **New touches**: flying kiss, hug, laughing hard, attitude, emotional, teary eyes, miss you, shy, sorry, celebrate, angry and a knockout punch
+- 🔎 **Emoji search** that understands slang and spelling mistakes
+- ↩️ **Undo** any message you sent from its long-press menu, with no trace left
+- 🌍 **Hazel Team on Earth**: say hello to the people who make Hazel
+- 🔐 **Locked chats always hidden**; open them with your secret code or your fingerprint
+- 🧮 **Cover icons that really work**: Calculator, Weather, Notes, Daily Quotes and Brain Puzzle
+- 📱 **Installs on more phones**, including older Redmi and Xiaomi models
+
+## In 6.9
+
+- 🌍 **Earth requests reach closed phones**: sealed so only they can open it, and it wakes their phone
 - 🔔 **Tap a request notification** to open that request straight away
 
 ## In 6.8
