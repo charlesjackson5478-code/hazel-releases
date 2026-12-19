@@ -4,11 +4,19 @@
 
 ## Download the latest version
 
-**Hazel 7.1**: [Hazel-7.1.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.1/Hazel-7.1.apk)
+**Hazel 7.2**: [Hazel-7.2.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.2/Hazel-7.2.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
 
-## What's new in 7.1
+## What's new in 7.2
+
+- ✅ **One-tap setup**: a single Allow screen and you're done
+- 📞 **Calls shrink to a small floating window** when you press Back or Home, voice and video
+- 🖼️ **Photos and screenshots send fast** and arrive even if your phone goes to sleep
+- 🤫 **Under a cover icon, calls stay silent** and show as missed calls inside Hazel
+- 🧹 **Simpler settings**, files up to 100 MB
+
+## In 7.1
 
 - 📞 **Calls ring reliably** even when the two phones' clocks don't match
 - 🕒 **Messages in the right order, on your own clock**, wherever the other phone is
