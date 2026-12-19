@@ -4,11 +4,18 @@
 
 ## Download the latest version
 
-**Hazel 7.2**: [Hazel-7.2.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.2/Hazel-7.2.apk)
+**Hazel 7.3**: [Hazel-7.3.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.3/Hazel-7.3.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
 
-## What's new in 7.2
+## What's new in 7.3
+
+- 🌍 **Language exchange on Earth**: say which languages you speak and which you're learning, and practise with native speakers anywhere
+- 📞 **Calls show in the chat list** in every layout
+- 🔔 **Choose your notification icon**
+- 🎨 **Simpler app icons**
+
+## In 7.2
 
 - ✅ **One-tap setup**: a single Allow screen and you're done
 - 📞 **Calls shrink to a small floating window** when you press Back or Home, voice and video
