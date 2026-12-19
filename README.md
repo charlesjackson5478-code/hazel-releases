@@ -4,11 +4,19 @@
 
 ## Download the latest version
 
-**Hazel 7.0**: [Hazel-7.0.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.0/Hazel-7.0.apk)
+**Hazel 7.1**: [Hazel-7.1.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.1/Hazel-7.1.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
 
-## What's new in 7.0
+## What's new in 7.1
+
+- 📞 **Calls ring reliably** even when the two phones' clocks don't match
+- 🕒 **Messages in the right order, on your own clock**, wherever the other phone is
+- 📋 **Calls show in the chat list**, like WhatsApp
+- 🧹 **Clear a chat on both phones** and stay connected
+- 🌦️ **Cover icons get matching notifications**: the weather, a quote, a new puzzle
+
+## In 7.0
 
 - 💋 **New touches**: flying kiss, hug, laughing hard, attitude, emotional, teary eyes, miss you, shy, sorry, celebrate, angry and a knockout punch
 - 🔎 **Emoji search** that understands slang and spelling mistakes
