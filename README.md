@@ -4,11 +4,16 @@
 
 ## Download the latest version
 
-**Hazel 7.3**: [Hazel-7.3.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.3/Hazel-7.3.apk)
+**Hazel 7.4**: [Hazel-7.4.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.4/Hazel-7.4.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
 
-## What's new in 7.3
+## What's new in 7.4
+
+- ⚡ **No more slow-down when sending or receiving photos and videos**
+- 🎬 **Videos are shrunk to 720p before sending**, so they go much faster
+
+## In 7.3
 
 - 🌍 **Language exchange on Earth**: say which languages you speak and which you're learning, and practise with native speakers anywhere
 - 📞 **Calls show in the chat list** in every layout
