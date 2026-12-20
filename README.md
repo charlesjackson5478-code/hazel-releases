@@ -4,9 +4,15 @@
 
 ## Download the latest version
 
-**Hazel 7.4**: [Hazel-7.4.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.5/Hazel-7.5.apk)
+**Hazel 7.4**: [Hazel-7.4.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.6/Hazel-7.6.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
+
+## What's new in 7.6
+
+- 🖼️ **Pick many photos, videos or files at once** (up to 30)
+- 🗑️ **Delete for me / for everyone on photos, videos, files and touches** — just long-press
+- 🔔 **Updates pop up wherever you are in Hazel**, and Hazel checks for one every time it opens
 
 ## What's new in 7.5
 
