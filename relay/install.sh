@@ -12,6 +12,7 @@ sudo mkdir -p /opt/hazel-relay
 BASE=https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/relay
 sudo curl -fsSL $BASE/server.js -o /opt/hazel-relay/server.js
 sudo curl -fsSL $BASE/package.json -o /opt/hazel-relay/package.json
+if [ -n "$RELAY_SEED" ]; then echo "{\"seed\":\"$RELAY_SEED\"}" | sudo tee /opt/hazel-relay/relay-key.json >/dev/null; sudo chmod 600 /opt/hazel-relay/relay-key.json; fi
 cd /opt/hazel-relay && sudo npm install --omit=dev --silent >/dev/null
 # open the network ports the relay uses (Ubuntu images on Oracle block them by default)
 if command -v iptables >/dev/null; then
