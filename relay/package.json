@@ -1,0 +1,2 @@
+{ "name": "hazel-relay", "version": "1.0.0", "private": true, "main": "server.js",
+  "dependencies": { "hyperdht": "6.36.0", "blind-relay": "1.6.1" } }

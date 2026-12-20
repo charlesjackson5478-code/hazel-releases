@@ -1,0 +1,43 @@
+#!/bin/bash
+# Hazel relay: one-command install for an Ubuntu server (Oracle Cloud Always Free or any VPS).
+set -e
+echo "Installing the Hazel relay. This takes about 2 minutes..."
+sudo apt-get update -y >/dev/null
+sudo apt-get install -y curl ca-certificates >/dev/null
+if ! command -v node >/dev/null || [ "$(node -p 'process.versions.node.split(".")[0]')" -lt 20 ]; then
+  curl -fsSL https://deb.nodesource.com/setup_22.x | sudo -E bash - >/dev/null
+  sudo apt-get install -y nodejs >/dev/null
+fi
+sudo mkdir -p /opt/hazel-relay
+BASE=https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/relay
+sudo curl -fsSL $BASE/server.js -o /opt/hazel-relay/server.js
+sudo curl -fsSL $BASE/package.json -o /opt/hazel-relay/package.json
+cd /opt/hazel-relay && sudo npm install --omit=dev --silent >/dev/null
+# open the network ports the relay uses (Ubuntu images on Oracle block them by default)
+if command -v iptables >/dev/null; then
+  sudo iptables -I INPUT -p udp -j ACCEPT || true
+  sudo apt-get install -y iptables-persistent >/dev/null 2>&1 || true
+  sudo netfilter-persistent save >/dev/null 2>&1 || true
+fi
+sudo tee /etc/systemd/system/hazel-relay.service >/dev/null <<UNIT
+[Unit]
+Description=Hazel relay
+After=network-online.target
+[Service]
+WorkingDirectory=/opt/hazel-relay
+ExecStart=/usr/bin/node /opt/hazel-relay/server.js
+Restart=always
+RestartSec=5
+[Install]
+WantedBy=multi-user.target
+UNIT
+sudo systemctl daemon-reload
+sudo systemctl enable --now hazel-relay >/dev/null
+sleep 8
+echo ""
+echo "================================================================"
+echo "Your relay key:"
+cd /opt/hazel-relay && sudo node server.js --key
+echo "================================================================"
+echo "Copy the long line above (64 letters and numbers) and send it to Claude,"
+echo "or paste it into Hazel > Control centre > Relay server > Save."
