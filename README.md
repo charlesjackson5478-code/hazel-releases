@@ -4,9 +4,25 @@
 
 ## Download the latest version
 
-**Hazel 7.4**: [Hazel-7.4.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.6/Hazel-7.6.apk)
+**Hazel 7.8**: [Hazel-7.8.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.8/Hazel-7.8.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
+
+## What's new in 7.8
+
+- 📝 **Notes to self**: a chat with just you, for notes, photos, files and links. Works with no internet
+- 🎨 **Eight new styles**, each with a light and a dark version, and dark mode with one tap
+- 🙂 **48 new avatars**: people, moods, 3D looks and animals, or build your own
+- ⚙️ **Simpler Settings**: everything in a few clear places
+- ⚡ **Lighter on memory and easier to read** on small phones and with large text
+
+**Also new since 7.6**
+
+- 📞 **The screen turns off at your ear** during a call, and comes back when you take the phone away
+- 🔄 **Calls reconnect by themselves** when your internet drops or changes
+- 📜 **Your whole chat history**: long chats open quickly, and you can scroll or search back to the first message
+- ✉️ **More reliable sending**: messages and files keep going even if you leave the chat
+- 🔍 **Zoom photos**, and see on the chat list if your last message was seen
 
 ## What's new in 7.6
 
