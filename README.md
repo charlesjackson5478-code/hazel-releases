@@ -4,9 +4,17 @@
 
 ## Download the latest version
 
-**Hazel 7.8**: [Hazel-7.8.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v7.8/Hazel-7.8.apk)
+**Hazel 9.1**: [Hazel-9.1.apk](https://raw.githubusercontent.com/charlesjackson5478-code/hazel-releases/main/v9.1/Hazel-9.1.apk)
 
 Open the link on your Android phone, then install. Hazel also tells you inside the app when a newer version is ready. Works on Android 10 and newer, and on Android 9 phones with a 64-bit system (many Redmi and Xiaomi phones).
+
+## What's new in 9.1
+
+- 🎨 **A whole new look**, with bigger text, a new icon and a little town on top of each page
+- 🌅 **The sun and moon move with your own day.** Tap the town to fold it away, or switch it off
+- 🌍 **Globe**: practise languages with people around the world. Off until you switch it on
+- 🔔 **Clearer notifications** that pop up and say who wrote, with a test button
+- ✋ **Requests show only once**
 
 ## What's new in 7.8
 
